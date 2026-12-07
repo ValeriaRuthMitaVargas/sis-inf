@@ -6,7 +6,7 @@
 
 Definir quiénes visitan el perfil `sis-inf` en GitHub, qué busca cada audiencia en `README.md` y `README.en.md`, y qué indicadores permiten saber si el perfil cumple su función como vitrina pública de la carrera.
 
-Este documento complementa el [diccionario de métricas del perfil](../diccionario-metricas-perfil.md), que describe cómo se calculan las cifras, y el [benchmarking de perfiles universitarios](benchmarking-perfiles-universitarios.md), que compara el perfil con otras organizaciones.
+Este documento complementa el [diccionario de métricas del perfil](https://github.com/sis-inf/sis-inf/blob/dev/docs/diccionario-metricas-perfil.md), que describe cómo se calculan las cifras, y el [benchmarking de perfiles universitarios](https://github.com/sis-inf/sis-inf/blob/dev/docs/producto/benchmarking-perfiles-universitarios.md), que compara el perfil con otras organizaciones.
 
 ## 2. Audiencias
 
